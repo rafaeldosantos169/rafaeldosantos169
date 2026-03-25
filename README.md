@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Olá, eu sou rafael
 
-<!--
-**rafaeldosantos169/rafaeldosantos169** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Estudante de ads 
+ Atualmente aprendendo c  
+ Interesse em: programação, desenvolvimento web, jogos, etc
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+ Sobre mim
+Sou um estudante que está aprendendo programação e buscando melhorar minhas habilidades em desenvolvimento de software.
+
+
+
+ Tecnologias que estou aprendendo
+- C
+- Java
+- Git e GitHub
+
+
+
+ Atualmente estudando
+- Programação em C
+- Git e GitHub
+- Conceitos de POO
+
+
+
+Como me encontrar
+- GitHub: https://github.com/rafaeldosantos169
+
+
+
+✨ Obrigado por visitar meu perfil!
